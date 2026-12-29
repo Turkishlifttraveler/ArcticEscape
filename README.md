@@ -1,6 +1,6 @@
 # Hello Welcome My Github profile 
 
-## I am currently actively learning Lua. 
+## CyberSecurity Beginner
 
 # SKILLS 
                                
